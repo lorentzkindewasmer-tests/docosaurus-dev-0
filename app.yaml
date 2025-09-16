@@ -1,0 +1,4 @@
+kind: wasmer.io/App.v0
+name: docosaurus-dev-0
+owner: lorentzkindewasmer-tests
+package: .
